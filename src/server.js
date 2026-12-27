@@ -4,9 +4,9 @@ import cors from 'cors';
 import helmet from 'helmet';
 import logger from './middleware/logger.js';
 import { connectMongoDB } from './db/connectMongoDB.js';
-import { notFoundHandler } from "./middleware/notFoundHandler.js";
-import { errorHandler } from "./middleware/errorHandler.js";
-import notesRoutes from "./routes/notesRoutes.js";
+import { notFoundHandler } from './middleware/notFoundHandler.js';
+import { errorHandler } from './middleware/errorHandler.js';
+import notesRoutes from './routes/notesRoutes.js';
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
